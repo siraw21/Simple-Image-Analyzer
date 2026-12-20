@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python packages and test files
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# YOLO downloaded models and generated outputs
+*.pt
+runs/
+wandb/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Frontend dependencies
+frontend/node_modules/
+frontend/dist/
+
+# Build and cache files
+.cache/
+.vite/
+
+# Editor settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
